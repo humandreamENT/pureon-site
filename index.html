@@ -43,7 +43,7 @@
       display: flex; align-items: center; justify-content: space-between;
     }
     .brand { display: flex; align-items: center; }
-    .brand img { height: 44px; width: auto; }
+    .brand img { height: 60px; width: auto; }
     nav { display: flex; gap: 26px; align-items: center; }
     nav a { font-size: 14px; font-weight: 600; color: var(--text-sub); transition: color .2s; }
     nav a:hover { color: var(--navy); }
@@ -184,6 +184,7 @@
     @media (max-width: 960px) {
       .hero-inner, .about-grid, .grid-4, .process-grid, .gallery-grid, .contact-box { grid-template-columns: 1fr; }
       nav a:not(.nav-cta) { display: none; }
+      .brand img { height: 50px; }
       .hero { padding: 124px 20px 72px; }
       section { padding: 64px 20px; }
       .contact-box { padding: 32px 20px; }
@@ -191,7 +192,8 @@
   </style>
   <link rel="icon" href="/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="512x512" href="/favicon-512.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="canonical" href="https://pureoncompany.co.kr/">
   <meta name="naver-site-verification" content="e50ace6f95df1412dc829d62b0a165d9d288d725" />
   <meta property="og:image" content="https://pureoncompany.co.kr/assets/logo.png">
@@ -217,7 +219,7 @@
   <header>
     <div class="nav-inner">
       <a href="#" class="brand">
-        <img src="assets/logo.png" alt="푸르온컴퍼니" />
+        <img src="assets/logo-mark.png" alt="푸르온컴퍼니" />
       </a>
       <nav>
         <a href="#about">회사소개</a>
